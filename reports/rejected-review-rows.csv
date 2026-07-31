@@ -1,0 +1,12 @@
+﻿line,id,reason
+37,c_001015,missing required: address
+61,c_001116,reviews_count is negative
+96,c_001122,rating out of range 0..5
+98,c_001079,reviews_count is not integer
+197,c_001186,rating out of range 0..5
+200,c_001187,reviews_count is not integer
+204,c_001049,duplicate id in CSV
+205,c_001050,duplicate id in CSV
+206,c_001075,duplicate id in CSV
+207,,empty row
+208,,empty row

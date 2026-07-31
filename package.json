@@ -1,0 +1,33 @@
+{
+  "name": "polza-technical-specialist-test",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test tests/**/*.test.ts",
+    "db:schema": "tsx scripts/run-sql.ts schema.sql",
+    "db:queries": "tsx scripts/run-sql.ts queries.sql",
+    "load:json": "tsx scripts/load-json.ts data",
+    "load:review": "tsx scripts/load-review.ts data/review.csv"
+  },
+  "dependencies": {
+    "next": "^16.0.0",
+    "pg": "^8.13.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/pg": "^8.11.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "eslint": "^9.0.0",
+    "eslint-config-next": "^16.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.8.0"
+  }
+}
